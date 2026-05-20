@@ -4,7 +4,7 @@
 
 <!-- Descrever um resumo sobre o trabalho. -->
 
-### R
+### Resumo
   O trabalho consiste no desenvolvimento de um Sistema de Partidas de Blackjack Multiplayer em Tempo Real. A plataforma online permitirá que usuários participem de partidas de Blackjack (21) em salas separadas, com comunicação em tempo real por WebSockets, autenticação de usuários, gerenciamento de perfil, ranking, histórico de pontuação e recursos sociais.
 
   A lógica principal do jogo será centralizada no servidor, que será responsável por controlar o baralho, validar jogadas, distribuir cartas, aplicar as regras da banca e sincronizar o estado global da partida. O cliente atuará como uma interface reativa, exibindo ao usuário o estado atualizado da sala e permitindo a realização das ações disponíveis em cada turno.
